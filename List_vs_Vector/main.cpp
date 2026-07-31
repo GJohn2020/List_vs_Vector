@@ -1,28 +1,5 @@
-//#include "Benchmark.h"
-//#include "RandomGenerator.h"
-//
-//#include <iostream>
-//
-//
-//int main()
-//{
-//    const size_t N = 400000;
-//
-//
-//    auto numbers = generateDistinctRandomNumbers(N);
-//
-//
-//    benchmarkVector(numbers);
-//
-//    benchmarkList(numbers);
-//
-//    benchmarkSet(numbers);
-//
-//    benchmarkExtra(numbers);
-//}
 #include "Benchmark.h"
 #include "RandomGenerator.h"
-
 #include <iostream>
 #include <vector>
 

@@ -1,5 +1,4 @@
 #include "Benchmark.h"
-
 #include <list>
 #include <vector>
 #include <algorithm>

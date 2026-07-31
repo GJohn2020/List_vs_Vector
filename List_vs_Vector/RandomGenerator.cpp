@@ -1,5 +1,4 @@
 #include "RandomGenerator.h"
-
 #include <algorithm>
 #include <numeric>
 #include <random>
