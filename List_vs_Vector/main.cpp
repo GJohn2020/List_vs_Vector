@@ -21,15 +21,16 @@ int main()
         std::cout << "..........................\n";
 
 
-        auto numbers = generateDistinctRandomNumbers(N);
+        for (int run = 1; run <= 3; ++run)
+        {
+            std::cout << "\nRun " << run << "\n";
 
+            auto numbers = generateDistinctRandomNumbers(N);
 
-        benchmarkVector(numbers);
-
-        benchmarkList(numbers);
-
-        benchmarkSet(numbers);
-
-        benchmarkExtra(numbers);
+            benchmarkVector(numbers);
+            benchmarkList(numbers);
+            benchmarkSet(numbers);
+            benchmarkExtra(numbers);
+        }
     }
 }
